@@ -1,6 +1,6 @@
 # Dataset
 
-This folder contains the datasets used for the Zoloto Salon Meta Ads Performance Analytics project.
+This folder contains the datasets used for the Salon Meta Ads Performance Analytics project.
 
 The project uses three reporting levels:
 
