@@ -1,4 +1,4 @@
-# Zoloto Salon – Meta Ads Performance Analytics
+# Salon – Meta Ads Performance Analytics
 
 ## 1. Project Overview
 
